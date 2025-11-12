@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Subscriu-te a la newsletter - Michael Jackson</title>
+</head>
+<body>
+  <header>
+    <h1>Subscriu-te</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="discografia.html">Discografia</a></li>
+        <li><a href="newsletter.html">Newsletter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Formulari d'inscripció</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dades personals</legend>
+
+          <label for="nom">Nom:</label>
+          <input type="text" id="nom" name="nom" required>
+
+          <label for="cognoms">Cognoms:</label>
+          <input type="text" id="cognoms" name="cognoms" required>
+
+          <label for="edat">Edat:</label>
+          <input type="number" id="edat" name="edat" min="0" max="120" required>
+
+          <label for="pais">País:</label>
+          <select id="pais" name="pais" required>
+            <option value="">--Selecciona un país--</option>
+            <option value="espanya">Espanya</option>
+            <option value="estats-units">Estats Units</option>
+            <option value="regne-unit">Regne Unit</option>
+            <option value="altres">Altres</option>
+          </select>
+
+          <label for="email">Correu electrònic:</label>
+          <input type="email" id="email" name="email" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Interessos</legend>
+          <p>Tria les teves preferències:</p>
+          <label><input type="checkbox" name="interes" value="novetats"> Notícies</label>
+          <label><input type="checkbox" name="interes" value="tours"> Merchandising</label>
+          <label><input type="checkbox" name="interes" value="ofertes"> Llibres i bibliografíes </label>
+        </fieldset>
+
+        <button type="submit">Subscriure'm</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Formulari de inscripció.</p>
+  </footer>
+</body>
+</html>
